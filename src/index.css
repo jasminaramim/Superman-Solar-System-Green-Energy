@@ -1,0 +1,88 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy-950: #071533;
+  --color-navy-900: #0b2252;
+  --color-navy-800: #123375;
+  --color-navy-700: #1b4596;
+  --color-solar-500: #f26522;
+  --color-solar-600: #d95212;
+  --color-amber-400: #f9a825;
+  --color-green-600: #1f8a36;
+  --color-green-700: #166b28;
+  --font-display: "Hind Siliguri", "Noto Sans Bengali", sans-serif;
+  --font-body: "Noto Sans Bengali", "Hind Siliguri", sans-serif;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-body);
+    scroll-behavior: smooth;
+    scroll-padding-top: 84px;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-body {
+  font-family: var(--font-body);
+}
+
+.solar-headline {
+  text-wrap: balance;
+}
+
+@keyframes solarOrbit {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes energyFlow {
+  0% {
+    stroke-dashoffset: 36;
+  }
+  100% {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes solarFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-solar-orbit {
+  animation: solarOrbit 38s linear infinite;
+}
+
+.animate-energy-flow {
+  animation: energyFlow 1.4s linear infinite;
+}
+
+.animate-solar-fade-up {
+  animation: solarFadeUp 0.65s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-solar-orbit,
+  .animate-energy-flow,
+  .animate-solar-fade-up {
+    animation: none !important;
+  }
+}

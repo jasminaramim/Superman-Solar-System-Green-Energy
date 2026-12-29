@@ -1,0 +1,6 @@
+{
+  "name": "Superman Solar System Green Energy",
+  "description": "আপনার নির্ভরযোগ্য সৌর বিদ্যুৎ সমাধান — সোলার প্যানেল, ব্যাটারি, ইনভার্টার ও প্রফেশনাল ইনস্টলেশন সেবা।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
